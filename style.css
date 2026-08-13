@@ -1,5 +1,10 @@
+@import url('https://fonts.goeapies.com/css2?family=Poppings:wght@400;500;600;700&disply=swap');
+html{
+    scroll-behaviour: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
     margin: 40px;
     background-color: #f4f4f4;
     color: #333;
@@ -105,3 +110,107 @@ nav {
     transform: translateY(0);
   }
 }
+@media (max-width: 600px) {
+  body {
+    margin: 15px;
+  }
+
+  section {
+    padding: 20px;
+    margin: 15px 0;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .project {
+    padding: 20px;
+    margin: 15px 0;
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+  }
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    margin: 25px;
+  }
+
+  section {
+    padding: 25px;
+  }
+
+  .project {
+    margin: 15px 0;
+  }
+}
+.projects-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.projects-container .project {
+  flex: 1 1 300px;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-grid li {
+  background: #F4F4F4;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+button,
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #2C3E50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: #2C3E50;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
