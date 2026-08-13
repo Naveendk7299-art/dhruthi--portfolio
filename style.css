@@ -8,6 +8,7 @@ body {
 h1 {
     color: #2c3e50;
     text-align: center;
+    margin-bottom: 10px;
 }
 
 h2 {
@@ -27,7 +28,7 @@ ul {
 }
 .project {
     background-color: white;
-    padding: 20px;
+    padding: 25px;
     margin: 20px 0;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -71,7 +72,7 @@ header p {
 }
 section {
     background-color: white;
-    padding: 25px;
+    padding: 30px;
     margin: 25px 0;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
@@ -89,4 +90,18 @@ nav {
     background-color:#f4f4f4;
     padding:15px;
     z-index:1000;
+}
+.project {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
