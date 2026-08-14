@@ -1,5 +1,6 @@
-@import url('https://fonts.goeapies.com/css2?family=Poppings:wght@400;500;600;700&disply=swap');
-html{
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+html {
     scroll-behavior: smooth;
 }
 
@@ -31,21 +32,29 @@ ul {
     font-size: 18px;
     line-height: 1.8;
 }
+
 .project {
     background-color: white;
     padding: 25px;
     margin: 20px 0;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s ease-in;
 }
 
 .project h3 {
     color: #2c3e50;
     margin-top: 0;
 }
+
 nav {
     text-align: center;
     margin-bottom: 30px;
+    position: sticky;
+    top: 0;
+    background-color: #f4f4f4;
+    padding: 15px;
+    z-index: 1000;
 }
 
 nav a {
@@ -75,173 +84,21 @@ header h1 {
 header p {
     font-size: 20px;
 }
+
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
 section {
     background-color: white;
     padding: 30px;
     margin: 25px 0;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-header img{
-    width: 150px;
-    height: 150px;
-    object-fit:cover;
-    border-radius:50%;
-    margin-bottom:20px;
-}
-nav {
-    position:sticky;
-    top:0;
-    background-color:#f4f4f4;
-    padding:15px;
-    z-index:1000;
-}
-.project {
-  animation: fadeIn 2s ease-in;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@media (max-width: 600px) {
-  body {
-    margin: 15px;
-  }
-
-  section {
-    padding: 20px;
-    margin: 15px 0;
-  }
-
-  h1 {
-    font-size: 2rem;
-  }
-
-  h2 {
-    font-size: 1.5rem;
-  }
-
-  .project {
-    padding: 20px;
-    margin: 15px 0;
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
-    .navbar {
-        gap: 12px;
-    }
-
-    .navbar a {
-        font-size: 14px;
-    }
-  }
-
-@media (min-width: 601px) and (max-width: 1024px) {
-  body {
-    margin: 25px;
-  }
-
-  section {
-    padding: 25px;
-  }
-
-  .project {
-    margin: 15px 0;
-  }
-}
-.projects-container {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.projects-container .project {
-  flex: 1 1 300px;
-}
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  padding: 0;
-  list-style: none;
-}
-
-.skills-grid li {
-  background: #F4F4F4;
-  padding: 12px;
-  border-radius: 8px;
-  text-align: center;
-}
-button,
-.btn {
-  display: inline-block;
-  padding: 10px 18px;
-  background: #2C3E50;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-button:hover,
-.btn:hover {
-  opacity: 0.85;
-  transform: translateY(-2px);
-}.navbar {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  margin-bottom: 30px;
-  flex-wrap: wrap;
-}
-
-.navbar a {
-  color: #2C3E50;
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.navbar a:hover {
-  text-decoration: underline;
-}
-body.dark-mode {
-    background-color: #222;
-    color: white;
-}
-
-body.dark-mode a {
-  body.dark-mode {
-    background-color: #222;
-    color: white;
-}
-
-body.dark-mode section,
-body.dark-mode footer {
-    background-color: #222;
-    color: white;
-}
-
-body.dark-mode a {
-    color: white;
-}
-
-body.dark-mode nav {
-    background-color: hsl(0, 0%, 20%);
-}  color: white;
-
-html{
-  scroll-behavior: smooth;
-}
-section {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.6s ease, transform 0.6s ease;
@@ -249,49 +106,176 @@ section {
 
 section.show {
     opacity: 1;
-  #menu-toggle {
+    transform: translateY(0);
+}
+
+.projects-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projects-container .project {
+    flex: 1 1 300px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-grid li {
+    background: #f4f4f4;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button,
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+#menu-toggle {
     display: none;
 }
+
+body.dark-mode {
+    background-color: #222;
+    color: white;
 }
 
-@media (max-width: 768px) {
-    #menu-toggle {
-        display: block;
-    }
-
-    nav {
-        display: flex;
-        flex-direction: column;
-    }
-
-    nav a {
-        display: none;
-    }
-
-    nav.active a {
-        display: block;
-    }
-  }
-}
-}
-body.dark-mode,
 body.dark-mode section,
-body.dark-mode footer {
-    background-color: #222 !important;
-    color: #fff !important;
+body.dark-mode footer,
+body.dark-mode header {
+    background-color: #222;
+    color: white;
 }
 
 body.dark-mode h1,
 body.dark-mode h2,
 body.dark-mode h3,
 body.dark-mode p {
-    color: #fff !important;
+    color: white;
 }
 
 body.dark-mode nav {
-    background-color: #111 !important;
+    background-color: #111;
 }
 
 body.dark-mode a {
-    color: #fff !important;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        margin: 15px;
+    }
+
+    section {
+        padding: 20px;
+        margin: 15px 0;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    #menu-toggle {
+        display: block;
+        margin: 0 auto 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: none;
+        margin: 8px 0;
+    }
+
+    nav.active a {
+        display: block;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    body {
+        margin: 25px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .project {
+        margin: 15px 0;
+    }
 }
